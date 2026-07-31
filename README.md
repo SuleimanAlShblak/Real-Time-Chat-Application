@@ -25,6 +25,26 @@ It uses SignalR and a Web API to enable instant communication between connected 
 
 ## How to Run
 
+### Docker
+
+From the project root, run:
+
+```sh
+cd Real-Time-Chat-Application\
+docker compose up --build
+```
+
+Then open:
+
+- UI: http://localhost:5176/
+- API: http://localhost:5001/
+
+To stop the containers later, run:
+
+```sh
+docker compose down
+```
+
 ### Backend
 
 To run the backend, follow these steps:
