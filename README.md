@@ -2,7 +2,7 @@
 
 ## Overview
 
-ChatApp is a web application built with **ASP.NET** for the backend and **Vue.js** for the frontend.
+Chat App is a web application built with **ASP.NET** for the backend and **Vue.js** for the frontend.
 It uses SignalR and a Web API to enable instant communication between connected users.
 
 ## Core Features
@@ -32,7 +32,7 @@ To run the backend, follow these steps:
 1. Navigate to the solution folder
 
     ```sh
-        cd ChatApp\ChatAppApi
+        cd Real-Time-Chat-Application\ChatAppApi
     ```
 
 1. Build the Project
@@ -61,7 +61,7 @@ To run the frontend, follow these steps:
 1. Navigate to the frontend project folder
 
     ```sh
-        cd ChatAppUi
+        cd Real-Time-Chat-Application\ChatAppUi
     ```
 
 1. Install the project packages:

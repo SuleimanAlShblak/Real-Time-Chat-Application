@@ -1,0 +1,25 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: chatapp-api
+    ports:
+      - "5001:5001"
+    environment:
+      ASPNETCORE_URLS: http://+:5001
+      ASPNETCORE_ENVIRONMENT: Development
+
+  ui:
+    image: node:24
+    container_name: chatapp-ui
+    working_dir: /app
+    volumes:
+      - ./ChatAppUi:/app
+    command: sh -c "npm install && npm run dev -- --host 0.0.0.0 --port 5176"
+    ports:
+      - "5176:5176"
+    environment:
+      VITE_API_BASE_URL: http://localhost:5001
+    depends_on:
+      - api
